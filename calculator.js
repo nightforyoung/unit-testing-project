@@ -30,7 +30,7 @@ function isEven(number) {
 // kuid praegu arvutab see 50% soodustuse.
 // Õpilaste ülesanne on viga testi abil avastada ja parandada.
 function getDiscount(price) {
-    return price * 0.5;
+    return price * 0.9;
 }
 
 module.exports = {
